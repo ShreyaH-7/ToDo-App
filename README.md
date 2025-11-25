@@ -30,7 +30,7 @@ This project was created as part of my internship web development task.
 - Toggle classes for completed tasks  
 
 
-## ✨ What I Learned Today
+##  What I Learned Today
 - How to build a complete working *To-Do List App* 
 - How to use JavaScript DOM to add elements to a webpage  
 - How to toggle classes to show completed tasks  
@@ -42,3 +42,5 @@ This project was created as part of my internship web development task.
 
 ##  Author  
 Shreya H
+## Live Website
+ https://shreyah-7.github.io/ToDo-App/
